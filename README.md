@@ -4,7 +4,7 @@ A responsive personal resume website built using HTML, CSS, and JavaScript.
 
 ## 🌐 Live Demo
 
-https://garvahuja1607-design.github.io/AI-Resume-Analyzer/
+[https://garvahuja1607-design.github.io/resume/](https://garvahuja1607-design.github.io/resume/)
 ## 🚀 Features
 
 - Responsive design
